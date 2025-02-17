@@ -4,8 +4,8 @@ The Fabric DWA uses a meta data driven automation framework. The source data can
 
 * [Setup](https://github.com/ProdataSQL/DWA/wiki/1.-Setup)
 * [Architecture](https://github.com/ProdataSQL/DWA/wiki/2.-Architecture)
-* [Notebook Templates](https://github.com/ProdataSQL/DWA/wiki/3.-Notebook-Templates)
-* [Data Pipelines](https://github.com/ProdataSQL/DWA/wiki/4.-Data-Pipelines)
-* [Deployments](https://github.com/ProdataSQL/DWA/wiki/5.-Deployments)
-* [Tutorials](https://github.com/ProdataSQL/DWA/wiki/6.-Tutorials)
-* [Overview](https://github.com/ProdataSQL/DWA/wiki/Overview)
+* [Overview](https://github.com/ProdataSQL/DWA/wiki/3.-Overview)
+* [Notebook Templates](https://github.com/ProdataSQL/DWA/wiki/4.-Notebook-Templates)
+* [Data Pipelines](https://github.com/ProdataSQL/DWA/wiki/5.-Data-Pipelines)
+* [Deployments](https://github.com/ProdataSQL/DWA/wiki/6.-Deployments)
+* [Tutorials](https://github.com/ProdataSQL/DWA/wiki/7.-Tutorials)
