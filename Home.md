@@ -1,1 +1,1 @@
-Welcome to the DWA wiki!
+### [Setup](https://https://github.com/ProdataSQL/DWA/wiki/Setup)
