@@ -13,11 +13,11 @@
 | PipelineGroupID | FK to the PipelineGroup that defines parent properties which will be inherited    | 1,2,3  
 | PipelineSequenbce | Sequence number for orchestration. All pipelines with same sequence will be executed in parallel.  
 Loose Standard is:
-# 100 Ingest.  Copying data into One Lake (Bronze)
-# 200 Extract. Copying data into Lakehouse (Silver)
-# 300 Transform and Load. Transforming data into DW with TSQL View or SProc Template (Gold)
-# 400 Refresh. Refresh Semantic Model
-# 500 Export. Export data from data warehouse or lakehouse
+100 Ingest.  Copying data into One Lake (Bronze)
+200 Extract. Copying data into Lakehouse (Silver)
+300 Transform and Load. Transforming data into DW with TSQL View or SProc Template (Gold)
+400 Refresh. Refresh Semantic Model
+500 Export. Export data from data warehouse or lakehouse
 <b>Related Tables</b>
 Todo: List link to related Tables
 
