@@ -1,7 +1,6 @@
 The  [Prodata](https://www.prodata.ie/) Fabric DWA uses a meta data driven automation framework.  DWA is a meta data automation framework for data warehousing and data engineering. We have been developing and improving this framework for 15 years and now it is available for Open Source for you to try.
 
 <BR>
-<BR>
 
 * [Setup](https://github.com/ProdataSQL/DWA/wiki/1.-Setup)
 * [Architecture](https://github.com/ProdataSQL/DWA/wiki/2.-Architecture)
