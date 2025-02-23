@@ -8,7 +8,7 @@
 <b>Table Definition</b>     
 | Column       | Description     | Example
 |---|---|---|         
-| PipelineID | Primary Key    | 1,2,3 
+| PipelineID | Primary Key&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    | 1,2,3 
 | Pipeline | Logical Name of the Pipeline    | Ingest AW SFTP
 | PipelineGroupID | FK to the PipelineGroup that defines parent properties which will be inherited    | 1,2,3  
 | PipelineSequence | Sequence number for orchestration. All pipelines with same sequence will be executed in parallel. Loose Standard is:<BR>100 Ingest.  Copying data into One Lake (Bronze)<BR>200 Extract. Copying data into Lakehouse (Silver)<BR>300 Transform and Load. Transforming data into DW with TSQL View or SProc Template (Gold)<BR>400 Refresh. Refresh Semantic Model<BR>500 Export. Export data from data warehouse or lakehouse | 100,200,300
