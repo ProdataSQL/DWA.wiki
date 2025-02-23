@@ -7,7 +7,7 @@ This table stores one row per Pipeline across all stages (Ingest,Extract,Load,Ex
 | Object Type | Table      |
 | Primary Key | PipelineID |
 
-     
+<b>Table Definition</b>     
 | Column       | Description     | Example
 |---|---|---|         
 | PipelineID | Primary Key    | 1,2,3 
