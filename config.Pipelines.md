@@ -3,6 +3,6 @@ This table stores one row per Pipeline across all stages (Ingest,Extract,Load,Ex
 |Schema       |config   |
 |-------------|---------|
 | Object Type | Table   |
-| Primary Key | PipelineID |
+| Primary Key | PipelineID                       |
 
 
