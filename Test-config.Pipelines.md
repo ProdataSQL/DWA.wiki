@@ -9,8 +9,8 @@
 <table style="width: 100%; border-collapse: collapse;" border="1">
 <tr>
 <th style="width: 150px;">Column</th>
-<th style="width: 350px;">Description</th>
-<th style="width: 500px;">Example</th>
+<th style="width: 1200px;">Description</th>
+<th style="width: 100px;">Example</th>
 </tr>
 <tr>
 <td>PipelineID</td>
