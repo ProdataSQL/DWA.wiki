@@ -1,16 +1,28 @@
-|   |   |
-|---|---|     
-| Description       | stores one row per Pipeline across all stages (Ingest, Extract, Load, Export, Refresh). Use this table to add a new pipeline    |    
-| Schema       | config     |
-| Object Type | Table      |
-| Primary Key | PipelineID |
+<table style="width: 100%; border-collapse: collapse;" border="1">
+<tr>
+<td><b>Description</b></td>
+<td>Stores one row per Pipeline across all stages (Ingest, Extract, Load, Export, Refresh). Use this table to add a new pipeline</td>
+</tr>
+<tr>
+<td><b>Schema</b></td>
+<td>config</td>
+</tr>
+<tr>
+<td><b>Object Type</b></td>
+<td>Table</td>
+</tr>
+<tr>
+<td><b>Primary Key</b></td>
+<td>PipelineID</td>
+</tr>
+</table>
 
 <b>Table Definition</b>     
 <table style="width: 100%; border-collapse: collapse;" border="1">
 <tr>
 <th style="width: 150px;">Column</th>
-<th style="width: 600px;">Description</th>
-<th style="width: 150px;">Example</th>
+<th style="width: 800px;">Description</th>
+<th style="width: 100px;">Example</th>
 </tr>
 <tr>
 <td>PipelineID</td>
