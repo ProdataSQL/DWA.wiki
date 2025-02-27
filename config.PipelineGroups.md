@@ -162,24 +162,22 @@
 
 ### Sample TSQL to add a New Pipeline Group to metadata:
 ```sql
-INSERT INTO config.PipelineGroups 
-      ([PipelineGroupID]
-      ,[PipelineGroupName]
-      ,[PipelineGroupDesc]
-      ,[Template]
-      ,[SourceSettings]
-      ,[TargetSettings]
-      ,[Enabled]
-      ,[ActivitySettings]
-      ,[SourceConfigurationID]
-      ,[TargetConfigurationID]
-      ,[PackageGroup]
-      ,[Stage]
-      ,[PostExecuteSQL]
-      ,[PreExecuteSQL]
-      ,[SourceConnectionSettings]
-      ,[TargetConnectionSettings]
-      ,[ContinueOnError])
-
-VALUES(2, 'Extract Adventure Works CSV Files', 'Extract CSV Source files into Lakehouse', 'Extract-CSV', '{"header":true}', '{"SchemaName":"aw_stg"}', 1, NULL, 3, 5, 'AW', 'Extract', NULL, NULL, NULL, NULL, 1);
-
+    INSERT INTO config.PipelineGroups 
+          ([PipelineGroupID]
+          ,[PipelineGroupName]
+          ,[PipelineGroupDesc]
+          ,[Template]
+          ,[SourceSettings]
+          ,[TargetSettings]
+          ,[Enabled]
+          ,[ActivitySettings]
+          ,[SourceConfigurationID]
+          ,[TargetConfigurationID]
+          ,[PackageGroup]
+          ,[Stage]
+          ,[PostExecuteSQL]
+          ,[PreExecuteSQL]
+          ,[SourceConnectionSettings]
+          ,[TargetConnectionSettings]
+          ,[ContinueOnError])
+    VALUES(2, 'Extract Adventure Works CSV Files', 'Extract CSV Source files into Lakehouse', 'Extract-CSV', '{"header":true}', '{"SchemaName":"aw_stg"}', 1, NULL, 3, 5, 'AW', 'Extract', NULL, NULL, NULL, NULL, 1);
