@@ -65,7 +65,7 @@
 </tr>
 <tr>
 <td>config.Templates</td>
-<td></td>
+<td><a href="https://github.com/ProdataSQL/DWA/wiki/config.Templates" target="_blank">https://github.com/ProdataSQL/DWA/wiki/config.Templates</a></td>
 </tr>
 <tr>
 <td>config.Configurations</td>
