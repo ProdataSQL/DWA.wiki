@@ -1,18 +1,18 @@
 <table style="width: 100%; border-collapse: collapse;" border="1">
 <tr>
-<td><b>Description</b></td>
+<td style="width: 200px;"><b>Description</b></td>
 <td>Stores one row per group of pipelines that performs a common action (Ingest, Extract, Load, Export, Refresh). Use this table to add a new parent for pipelines for them to inherit common properties</td>
 </tr>
 <tr>
-<td><b>Schema</b></td>
+<td style="width: 200px;"><b>Schema</b></td>
 <td>config</td>
 </tr>
 <tr>
-<td><b>Object Type</b></td>
+<td style="width: 200px;"><b>Object Type</b></td>
 <td>Table</td>
 </tr>
 <tr>
-<td><b>Primary Key</b></td>
+<td style="width: 200px;"><b>Primary Key</b></td>
 <td>PipelineGroupID</td>
 </tr>
 </table>
@@ -20,8 +20,8 @@
 ### Table Definition
 <table style="width: 100%; border-collapse: collapse;" border="1">
 <tr>
-<th style="width: 150px;">Column</th>
-<th style="width: 800px;">Description</th>
+<th style="width: 200px;">Column</th>
+<th>Description</th>
 <th style="width: 100px;">Example</th>
 </tr>
 <tr>
@@ -47,12 +47,12 @@
 <tr>
 <td>SourceSettings</td>
 <td>JSON Parameters for the Source of pipelines group. The content will vary depending on each specific template. Json properties can be inherited by the child Pipelines and also inherited from the parent Templates</td>
-<td>{"Drive": "AdventureWorks", "Directory" : "AW/erp", "File" : "*.xlsx"}</td>
+<td>{ "Drive": "AdventureWorks", "Directory": "AW/erp", "File": "*.xlsx" }</td>
 </tr>
 <tr>
 <td>TargetSettings</td>
 <td>JSON Parameters for the target of the pipelines group. This could be the name of the target folder if an Ingest or the name of Lakehouse table to write to if an extract. Json properties can be inherited by the child Pipelines and also inherited from the parent Templates</td>
-<td>{"Directory": "landing/aw"}</td>
+<td>{ "Directory": "landing/aw" }</td>
 </tr>
 <tr>
 <td>Enabled</td>
@@ -60,10 +60,9 @@
 <td>0 | 1</td>
 </tr>
 <tr>
-<tr>
 <td>ActivitySettings</td>
 <td>Optional Parameter for a transform. This could be de-dupe instructions or an XLST transform if the template is XML. Often left empty</td>
-<td>{"Dedupe":true}</td>
+<td>{ "Dedupe": true }</td>
 </tr>
 <tr>
 <td>SourceConfigurationID</td>
@@ -75,6 +74,7 @@
 <td>Stores the link to Configuration ID to retrieve the connection settings for the target. Can be inherited by the parent Configurations</td>
 <td>1,2,3</td>
 </tr>
+<tr>
 <td>PackageGroup</td>
 <td>Name of the related Package Group for orchestration. Can also be inherited by the child Pipelines</td>
 <td>AW</td>
@@ -97,12 +97,12 @@
 <tr>
 <td>SourceConnectionSettings</td>
 <td>JSON Parameters for source connection such as SFTP Server, database, or API. Can also be inherited by the child Pipelines</td>
-<td>{"Host":"prodatasftp.blob.core.windows.net", "Port":22, "Username":"prodatasftp.prodata","keyvault":"https://kv-fabric-dev.vault.azure.net/", "SecretName":"prodata-sftp-password"}</td>
+<td>{ "Host": "prodatasftp.blob.core.windows.net", "Port": 22, "Username": "prodatasftp.prodata", "keyvault": "https://kv-fabric-dev.vault.azure.net/", "SecretName": "prodata-sftp-password" }</td>
 </tr>
 <tr>
 <td>TargetConnectionSettings</td>
 <td>JSON Parameters for target connection such as SFTP Server, database, or API. Can also be inherited by the child Pipelines</td>
-<td>{"Host":"prodatasftp.blob.core.windows.net", "Port":22, "Username":"prodatasftp.prodata","keyvault":"https://kv-fabric-dev.vault.azure.net/", "SecretName":"prodata-sftp-password"}</td>
+<td>{ "Host": "prodatasftp.blob.core.windows.net", "Port": 22, "Username": "prodatasftp.prodata", "keyvault": "https://kv-fabric-dev.vault.azure.net/", "SecretName": "prodata-sftp-password" }</td>
 </tr>
 <tr>
 <td>ContinueOnError</td>
@@ -110,6 +110,7 @@
 <td>1,0,null</td>
 </tr>
 </table>
+
 
 ### Foreign Keys
 <table style="width: 100%; border-collapse: collapse;" border="1">
@@ -148,7 +149,7 @@
 </tr>
 <tr>
 <td>config.Pipelines</td>
-<td></td>
+<td><a href="https://github.com/ProdataSQL/DWA/wiki/config.Pipelines" target="_blank">https://github.com/ProdataSQL/DWA/wiki/config.Pipelines</a></td>
 </tr>
 <tr>
 <td>config.Templates</td>
