@@ -1,5 +1,3 @@
-# `config.PipelineGroups`
-
 <table style="width: 100%; border-collapse: collapse;" border="1">
 <tr><td style="width: 200px;"><b>Description</b></td><td>Stores one row per group of pipelines that performs a common action (Ingest, Extract, Load, Export, Refresh). Use this table to add a new parent for pipelines for them to inherit common properties</td></tr>
 <tr><td style="width: 200px;"><b>Schema</b></td><td>config</td></tr>
