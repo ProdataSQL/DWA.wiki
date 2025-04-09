@@ -99,5 +99,5 @@ INSERT INTO config.PipelineGroups
       ,[TargetConnectionSettings]
       ,[ContinueOnError])
 VALUES(2, 'Extract Adventure Works CSV Files', 'Extract CSV Source files into Lakehouse', 
-      'Extract-CSV', '{"header":true}', '{"SchemaName":"aw_stg"}',
+       'Extract-CSV', '{"header":true}', '{"SchemaName":"aw_stg"}',
        1, NULL, 3, 5, 'AW', 'Extract', NULL, NULL, NULL, NULL, 1);
