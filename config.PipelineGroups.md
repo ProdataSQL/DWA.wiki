@@ -34,16 +34,13 @@
 
 ## Foreign Keys
 
-<table style="width: 100%; border-collapse: collapse;" border="1">
-<tr>
-<th style="width: 300px;">Foreign Table</th>
-<th style="width: 200px;">Foreign Key Column</th>
-</tr>
-<tr><td><a href="https://github.com/ProdataSQL/DWA/wiki/config.Pipelines" target="_blank">config.Pipelines</a></td><td>PipelineGroupID</td></tr>
-<tr><td><a href="https://github.com/ProdataSQL/DWA/wiki/config.Templates" target="_blank">config.Templates</a></td><td>Template</td></tr>
-<tr><td>config.Configurations</td><td>SourceConfigurationID</td></tr>
-<tr><td>config.Configurations</td><td>TargetConfigurationID</td></tr>
-</table>
+| Foreign Table       | Foreign Key Column     |
+|---------------------|------------------------|
+| [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)     | PipelineGroupID        |
+| [config.Templates](https://github.com/ProdataSQL/DWA/wiki/config.Templates)     | Template               |
+| config.Configurations                            | SourceConfigurationID  |
+| config.Configurations                            | TargetConfigurationID  |
+
 
 ---
 
