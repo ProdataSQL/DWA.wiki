@@ -19,6 +19,7 @@
 | ArtefactType       | Specifies the implementation type of the template                                                                                                                                                                                                                   | Notebook or DataPipeline                                                                           |
 
 
+
 ---
 
 ## Sample T-SQL to Add a New Template
