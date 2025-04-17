@@ -4,8 +4,8 @@ The  [Prodata](https://www.prodata.ie/) Fabric DWA uses a meta data driven autom
 
 * [Getting Started](https://github.com/ProdataSQL/DWA/wiki/1.-Getting-Started)
 * [Architecture](https://github.com/ProdataSQL/DWA/wiki/2.-Architecture)
-* [Templates](https://github.com/ProdataSQL/DWA/wiki/4.-Notebook-Templates)
-* [Deployments](https://github.com/ProdataSQL/DWA/wiki/6.-Deployment)
+* [Templates](https://github.com/ProdataSQL/DWA/wiki/3.-Templates)
+* Meta Database[Deployments](https://github.com/ProdataSQL/DWA/wiki/6.-Deployment)
 * [Tutorials](https://github.com/ProdataSQL/DWA/wiki/7.-Tutorials)
 
 
