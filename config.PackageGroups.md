@@ -1,6 +1,6 @@
 | Field         | Details                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description   | Package Group required for orchestration Grouping for Pipelines that share common configuration like a source system or source database. Properties can be set at the Pipeline Group level and inherited down.    |
+| Description   | A package group is a high-level category used to logically organize pipelines based on a common theme or business function. It simplifies data management, governance, and analysis by grouping similar data assets together.    |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
 | Primary&nbsp;Key | PackageGroup                                                                                                                                                        |
@@ -11,9 +11,9 @@
 
 | Column                     | Description                                                                                                                                                                                                                                                                     | Example                                 |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
-| PackageGroup               | Related orchestration Package Group                                                                                                                                                                                                                                             | AW                                      |
-| Monitored                  | Execution stage: Ingest, Extract, Load, Refresh, Export                                                                                                                                                                                                                         | Ingest                                  |
-| Sort Order             | TSQL Statement or Stored Procedure and parameters to execute after Pipeline. Use this for data validation and data quality. Can also be inherited by the child Pipelines                                                                                                        | 0, 1                 |
+| PackageGroup               | Logical name of the package group                                                                                                                                                                                                                                             | AW                                      |
+| Monitored                  | Tracking status for monitoring dashboard                                                                                                                                                                                                                         | 0, 1                                  |
+| Sort Order             | Specifies the execution order of the package groups                                                                                                        | 0, 1, 2                 |
 
 ---
 
