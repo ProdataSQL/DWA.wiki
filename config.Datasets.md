@@ -3,7 +3,7 @@
 | Description   | The datasets table stores information about datasets being monitored. It includes the dataset name, whether it’s being monitored, how old the data can be before it's considered stale, the related package group, configuration details, and the data owner. This helps ensure data is fresh and properly managed.    |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
-| Primary&nbsp;Key | Datasets                                                                                                                                                      |
+| Primary&nbsp;Key | Dataset                                                                                                                                                      |
 
 ---
 
