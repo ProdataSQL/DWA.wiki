@@ -19,15 +19,6 @@
 
 ---
 
-## Foreign Keys
-
-| Foreign Table       | Foreign Key Column     |
-|---------------------|------------------------|
-| config.Configurations                            | ConfigurationID  |
-
-
-
----
 
 ## Sample T-SQL to Add a New Pipeline
 
