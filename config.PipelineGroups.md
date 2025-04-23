@@ -38,8 +38,8 @@
 |---------------------|------------------------|
 | [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)     | PipelineGroupID        |
 | [config.Templates](https://github.com/ProdataSQL/DWA/wiki/config.Templates)     | Template               |
-| config.Configurations                            | SourceConfigurationID  |
-| config.Configurations                            | TargetConfigurationID  |
+| [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)                            | SourceConfigurationID  |
+| [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)                            | TargetConfigurationID  |
 
 
 ---
