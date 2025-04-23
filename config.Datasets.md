@@ -24,7 +24,7 @@
 
 | Foreign Table       | Foreign Key Column     |
 |---------------------|------------------------|
-| config.Configurations                            | ConfigurationID  |
+| [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)                            | ConfigurationID  |
 
 
 
