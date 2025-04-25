@@ -52,7 +52,7 @@
 ---
 
 
-## Sample T-SQL to Add a New Pipeline
+## Sample T-SQL to Add a New Log Entry 
 
 ```sql
 EXEC [audit].[usp_PipelineStart]  37, 'XXXXXXXX-D9F9-4204-AC47-XXXXXXXXXX', 'XXXXXXXXX-90FB-XXXX-A3CB-XXXXXXXXXXX', 'XXXXXXXX-90FB-XXXX-A3CB-XXXXXXXXXXX';
