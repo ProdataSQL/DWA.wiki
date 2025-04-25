@@ -30,7 +30,7 @@
 
 ---
 
-## Sample T-SQL to Add a New Pipeline
+## Sample T-SQL to Add New Table Joins
 
 ```sql
 INSERT INTO [config].[edwTableJoins]
