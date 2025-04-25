@@ -41,7 +41,7 @@
 
 ---
 
-## Sample T-SQL to Add a New Pipeline
+## Sample T-SQL to refresh PipelineMeta
 
 ```sql
 exec [config].[usp_PipelineBuildMetaData];
