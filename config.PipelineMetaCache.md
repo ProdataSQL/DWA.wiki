@@ -1,9 +1,9 @@
 | Field         | Details                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description   | A materialized table used by the metadata framework to optimize query performance. It is populated either by a stored procedure and automatically updated via triggers when changes occur in related configuration tables. This table serves as a central reference for pipeline metadata, reducing the need for frequent joins across multiple tables. |
+| Description   | Hash-based fingerprint representing the current state of data in the Pipelines, PipelineGroups, and related Configurations tables. It is used for change detection and rebuilds PipelineMeta table upon any change. |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
-| Primary&nbsp;Key | PipelineID                                                                                                                                                      |
+| Primary&nbsp;Key | No Primary Key                                                                                                                                                      |
 
 ---
 
@@ -11,21 +11,18 @@
 
 | Column                   | Description                                                                                                 | Example                                                                                                       |
 |--------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| ChecksumToken               | Primary key identifier for the pipeline.                                                                    | 1                                                                                                             |
+| ChecksumToken               | Checksum value across config.Pipelines, config.PipelineGroups, and config.Configurations tables                                                                    | -802706329                                                                                                             |
+
 
 ---
 
 ## Related Tables 
 
-* [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)
-* [config.PipelineGroups](https://github.com/ProdataSQL/DWA/wiki/config.PipelineGroups)
-* [config.Templates](https://github.com/ProdataSQL/DWA/wiki/config.Templates)
-* [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)
-* [config.PackageGroups](https://github.com/ProdataSQL/DWA/wiki/config.PackageGroups)
+* [config.PipelineMeta](https://github.com/ProdataSQL/DWA/wiki/config.PipelineMeta)
 
 ---
 
-## Sample T-SQL to Add a New CheckumToken 
+## Sample T-SQL that checks and updates new CheckumToken 
 
 ```sql
-exec [config].[usp_PipelineBuildMetaData];
+exec [config].[usp_PipelineQueue];
