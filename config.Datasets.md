@@ -30,7 +30,7 @@
 
 ---
 
-## Sample T-SQL to Add a New Pipeline
+## Sample T-SQL to Add a New Dataset
 
 ```sql
 INSERT INTO [config].[Datasets]
