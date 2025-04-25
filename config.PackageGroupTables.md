@@ -1,31 +1,36 @@
 | Field         | Details                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description   | A materialized table used by the metadata framework to optimize query performance. It is populated either by a stored procedure and automatically updated via triggers when changes occur in related configuration tables. This table serves as a central reference for pipeline metadata, reducing the need for frequent joins across multiple tables. |
+| Description   | Defines orchestration hierarchy between parent and child package groups and used to manage the execution flow     |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
-| Primary&nbsp;Key | PipelineID                                                                                                                                                      |
+| Primary&nbsp;Key | PackageGroup & TableID                                                                                                                                                      |
 
 ---
 
 ## Table Definition
 
-| Column                   | Description                                                                                                 | Example                                                                                                       |
-|--------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| ChecksumToken               | Primary key identifier for the pipeline.                                                                    | 1                                                                                                             |
+| Column                  | Description                                                                                                                                                                                                                                                         | Example                                                                                           |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| PackageGroup              | Logical name of the related parent package group defined in config.PackageGroups                                                                                                                                                                                                                                                              | AW, Sales                                                                                           |
+| TableID         | Related TableID                                                                                                                                                                                             | 1, 2, 3                                                                                          |
+
 
 ---
 
-## Related Tables 
+## Foreign Keys
 
-* [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)
-* [config.PipelineGroups](https://github.com/ProdataSQL/DWA/wiki/config.PipelineGroups)
-* [config.Templates](https://github.com/ProdataSQL/DWA/wiki/config.Templates)
-* [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)
-* [config.PackageGroups](https://github.com/ProdataSQL/DWA/wiki/config.PackageGroups)
+| Foreign Table       | Foreign Key Column     |
+|---------------------|------------------------|
+| [config.PackageGroups](https://github.com/ProdataSQL/DWA/wiki/config.PackageGroups)     | PackageGroup           |
+| [config.edwTables](https://github.com/ProdataSQL/DWA/wiki/config.edwTables)                             | TableID           |
+
 
 ---
 
-## Sample T-SQL to Add a New CheckumToken 
+## Sample T-SQL to add a new PackageGoupTables
 
 ```sql
-exec [config].[usp_PipelineBuildMetaData];
+INSERT INTO config.[PackageGroupTables] 
+      ([PackageGroup]
+      ,[TableID])
+VALUES('AW', 2);
