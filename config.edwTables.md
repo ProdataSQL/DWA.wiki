@@ -52,7 +52,7 @@
 
 ---
 
-## Sample T-SQL to Add a New Pipeline
+## Sample T-SQL to Add a New Table
 
 ```sql
 INSERT INTO [config].[edwTables]
