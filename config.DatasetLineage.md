@@ -1,31 +1,45 @@
 | Field         | Details                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description   | A materialized table used by the metadata framework to optimize query performance. It is populated either by a stored procedure and automatically updated via triggers when changes occur in related configuration tables. This table serves as a central reference for pipeline metadata, reducing the need for frequent joins across multiple tables. |
+| Description   | Table to tract the dataset changes for operations dashboard to audit and track the source data lineage |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
-| Primary&nbsp;Key | PipelineID                                                                                                                                                      |
+| Primary&nbsp;Key | No primary key                                                                                                                                                      |
 
 ---
 
 ## Table Definition
-
-| Column                   | Description                                                                                                 | Example                                                                                                       |
-|--------------------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| ChecksumToken               | Primary key identifier for the pipeline.                                                                    | 1                                                                                                             |
-
----
-
-## Related Tables 
-
-* [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)
-* [config.PipelineGroups](https://github.com/ProdataSQL/DWA/wiki/config.PipelineGroups)
-* [config.Templates](https://github.com/ProdataSQL/DWA/wiki/config.Templates)
-* [config.Configurations](https://github.com/ProdataSQL/DWA/wiki/config.Configurations)
-* [config.PackageGroups](https://github.com/ProdataSQL/DWA/wiki/config.PackageGroups)
+| Column             | Description                                                                                                       | Example                                                                                                         |
+|--------------------|-------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| Dataset    | The name or identifier of the dataset                                                                                                       | Finance-GL                                                                                                         |
+| DatasetTableName  | The specific table name within the dataset                                                                          | FactSales                                                                |
+| SourceDatabase | The name of the database where the source data resides                      | SalesDB                                                   |
+| SourceObject            | The object within the database used as the source (e.g., table or view)                                  | reports.Finance                                                                                                               |
+| SourceType | Type of the source object, such as "Table" or "View"                      | View                                                   |
+| SourceConnection | Connection string or identifier to connect to the source system or database                      | `{"DataLakeHouseID" : "xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}`                                                   |
+| PipelineID | Identifier for the data pipeline used to process or load the data                      | 1, 2, 3                                                   |
 
 ---
 
-## Sample T-SQL to Add a New CheckumToken 
+
+## Foreign Keys
+
+| Foreign Table       | Foreign Key Column     |
+|---------------------|------------------------|
+| [config.Datasets](https://github.com/ProdataSQL/DWA/wiki/config.Datasets)     | Dataset        |
+| [config.Pipelines](https://github.com/ProdataSQL/DWA/wiki/config.Pipelines)     | PipelineID               |
+
+---
+
+## Sample T-SQL to Add a New row
 
 ```sql
-exec [config].[usp_PipelineBuildMetaData];
+INSERT INTO config.Pipelines 
+      ([Dataset]
+      ,[DatasetTableName]
+      ,[SourceDatabase]
+      ,[SourceObject]
+      ,[SourceType]
+      ,[SourceConnection]
+      ,[PipelineID])
+VALUES('Finance', 'FactFinance', 'SalesDB', 'reports.Finance', 'View', 
+       '{"lakehouse":"FabricLH","lakehouseId" : "xxxxx-xxxxx-xxxx-xxxx-xxxxxxxxxx", "workspaceId":"xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxx"}', 5);
