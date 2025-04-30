@@ -1,6 +1,6 @@
 | Field         | Details                                                                                                                                                                  |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description   | Defines orchestration hierarchy between parent and child package groups and used to manage the execution flow     |
+| Description   | Defines related EDW tables for each package group, used for operations dashboard to monitor the loads     |
 | Schema        | config                                                                                                                                                                   |
 | Object&nbsp;Type | Table                                                                                                                                                                |
 | Primary&nbsp;Key | PackageGroup & TableID                                                                                                                                                      |
