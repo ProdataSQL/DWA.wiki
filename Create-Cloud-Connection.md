@@ -2,7 +2,7 @@
 2. Click **`New`** from the top left corner and click on **`Cloud`**
 <p align="center"> <img src="https://github.com/user-attachments/assets/eb62747c-f5dc-467d-918a-0866ad5f507e" alt="Manage Connections UI"> </p>
 
-3. Provide connection name and select either **`Fabric SQL Database`** or **`Fabric Data Pipelines`**
+3. Provide connection name and select either **`Fabric SQL Database`** or **`Fabric Data Pipelines`** or **`Power BI Semantic Model`**
 <p align="center"> <img src="https://github.com/user-attachments/assets/ad811ab2-f19e-460b-9054-bee6a882e4f1" alt="Select Connection Type"> </p>
 
 4. Click on **`Edit Credentials`** to provide username details
