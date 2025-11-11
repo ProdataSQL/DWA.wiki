@@ -27,7 +27,7 @@
 
 ---
 
-## Sample T-SQL to add a new PackageGoupTables
+## Sample T-SQL to add a new PackagegroupTables
 
 ```sql
 INSERT INTO config.[PackageGroupTables] 

@@ -22,7 +22,7 @@
 
 ---
 
-## Sample T-SQL that checks and updates new CheckumToken 
+## Sample T-SQL that checks and updates new checksumToken  
 
 ```sql
 exec [config].[usp_PipelineQueue];
