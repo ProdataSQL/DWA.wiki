@@ -3,6 +3,7 @@
 * [1. Getting Started](https://github.com/ProdataSQL/DWA/wiki/1.-Getting-Started)
 * [2. Architecture](https://github.com/ProdataSQL/DWA/wiki/2.-Architecture)
 * [3. Templates](https://github.com/ProdataSQL/DWA/wiki/3.-Templates)
+  * [AI](https://github.com/ProdataSQL/DWA/wiki/3.-Templates#AI)
   * [Ingest](https://github.com/ProdataSQL/DWA/wiki/3.-Templates#ingest)
   * [Extract](https://github.com/ProdataSQL/DWA/wiki/3.-Templates#extract)
   * [Transform/Load](https://github.com/ProdataSQL/DWA/wiki/3.-Templates#transformload)
